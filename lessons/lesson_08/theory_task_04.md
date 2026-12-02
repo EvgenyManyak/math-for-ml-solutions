@@ -24,7 +24,7 @@ $$ p_i = \frac{i - a}{n + 1 - 2a} $$
 
 $$ Z_i = \Phi^{-1}(p_i) $$
 
-Где $\Phi^{-1}$ — обратная функция распределения (PPF, Percent Point Function) стандарта нормального закона.
+   Где $\Phi^{-1}$ — обратная функция распределения (PPF, Percent Point Function) стандарта нормального закона.
 
 4.  Строим scatter plot $(Z_i, X_{sorted}[i])$.
 
