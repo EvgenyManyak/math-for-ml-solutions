@@ -30,11 +30,15 @@ $$ \mathbf{X} = L \mathbf{Z} $$
 
 будет иметь нужную ковариацию $\Sigma$.
 
-Для нашей матрицы $\Sigma = \begin{pmatrix} 1 & 0.9 \\ 0.9 & 1 \end{pmatrix}$:
+Для нашей матрицы
+
+$\Sigma = \begin{pmatrix} 1 & 0.9 \\ 0.9 & 1 \end{pmatrix}$:
 $L_{11} = \sqrt{1} = 1$
 $L_{21} = 0.9 / 1 = 0.9$
 $L_{22} = \sqrt{1 - 0.9^2} = \sqrt{0.19} \approx 0.4359$
-То есть $L = \begin{pmatrix} 1 & 0 \\ 0.9 & 0.4359 \end{pmatrix}$.
+То есть 
+
+$L = \begin{pmatrix} 1 & 0 \\ 0.9 & 0.4359 \end{pmatrix}$.
 
 Проверка: Если $z_1, z_2 \sim N(0,1)$, то:
 $x_1 = z_1$
