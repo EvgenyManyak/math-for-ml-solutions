@@ -12,9 +12,10 @@
 
 ## 3. Математическая идея
 
-Дано: $\mathbf{X} \sim N(\boldsymbol{\mu}, \Sigma)$, где $\boldsymbol{\mu} = [0, 0]^T$ и $\Sigma = \begin{pmatrix} 1 & 0.9 \\ 0.9 & 1 \end{pmatrix}$.
+Дано: $\mathbf{X} \sim N(\boldsymbol{\mu}, \Sigma)$, где $\boldsymbol{\mu} = [0, 0]^T$ и $`\Sigma = \begin{pmatrix} 1 & 0.9 \\ 0.9 & 1 \end{pmatrix}`$.
 
 **PDF 2D Нормали:**
+
 $$ f(\mathbf{x}) = \frac{1}{2\pi |\Sigma|^{1/2}} \exp\left( -\frac{1}{2} (\mathbf{x}-\boldsymbol{\mu})^T \Sigma^{-1} (\mathbf{x}-\boldsymbol{\mu}) \right) $$
 
 **Геометрия:**
@@ -24,7 +25,9 @@ $$ f(\mathbf{x}) = \frac{1}{2\pi |\Sigma|^{1/2}} \exp\left( -\frac{1}{2} (\mathb
 **Алгоритм генерации (Cholesky Decomposition):**
 Чтобы получить семплы из $N(0, \Sigma)$, нельзя просто брать две независимые нормали. Нужно применить линейное преобразование к стандартному нормальному вектору $\mathbf{Z} \sim N(0, I)$.
 Если $\Sigma = L L^T$ (разложение Холецкого, где $L$ — нижняя треугольная матрица), то:
+
 $$ \mathbf{X} = L \mathbf{Z} $$
+
 будет иметь нужную ковариацию $\Sigma$.
 
 Для нашей матрицы $\Sigma = \begin{pmatrix} 1 & 0.9 \\ 0.9 & 1 \end{pmatrix}$:
