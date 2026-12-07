@@ -22,13 +22,13 @@
 *   **Likelihood:** $L(\theta | data) \propto \theta^k (1-\theta)^{n-k}$
 *   **Posterior:**
 
-    $$ P(\theta | data) \propto L(\theta) \cdot f(\theta) $$
+$$ P(\theta | data) \propto L(\theta) \cdot f(\theta) $$
 
-    $$ P(\theta | data) \propto [\theta^k (1-\theta)^{n-k}] \cdot [\theta^{\alpha_0 - 1} (1-\theta)^{\beta_0 - 1}] $$
+$$ P(\theta | data) \propto [\theta^k (1-\theta)^{n-k}] \cdot [\theta^{\alpha_0 - 1} (1-\theta)^{\beta_0 - 1}] $$
 
     Группируем степени:
 
-    $$ P(\theta | data) \propto \theta^{k + \alpha_0 - 1} (1-\theta)^{(n-k) + \beta_0 - 1} $$
+$$ P(\theta | data) \propto \theta^{k + \alpha_0 - 1} (1-\theta)^{(n-k) + \beta_0 - 1} $$
 
 Это снова форма Бета-распределения!
 Новые параметры Posterior $Beta(\alpha_{new}, \beta_{new})$:
