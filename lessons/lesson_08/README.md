@@ -1,10 +1,10 @@
 ```markdown
 # Урок 08 · Ключевые распределения и ЦПТ на симуляциях
 
-![topic].(https://img.shields.io/badge/topic-Distributions%20%2F%20CLT-blue)
-![status].(https://img.shields.io/badge/homework-8%2F8-success)
-![stack].(https://img.shields.io/badge/stack-NumPy%20%7C%20Matplotlib-orange)
-![format].(https://img.shields.io/badge/format-8%20notebooks-lightgrey)
+![topic](https://img.shields.io/badge/topic-Distributions%20%2F%20CLT-blue)
+![status](https://img.shields.io/badge/homework-8%2F8-success)
+![stack](https://img.shields.io/badge/stack-NumPy%20%7C%20Matplotlib-orange)
+![format](https://img.shields.io/badge/format-8%20notebooks-lightgrey)
 
 > Распределение — это генеративный процесс. Его форму проверяют симуляцией (ЦПТ, Q-Q), параметры — оценкой (MoM/MLE), устойчивость — хвостами (Normal vs Cauchy). Байес замыкает цикл: prior × likelihood = posterior.
 
