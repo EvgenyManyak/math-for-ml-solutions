@@ -69,8 +69,8 @@ flowchart LR
 
 | Задание | График |
 |---|---|
-| 1 | ![bernoulli](assets/bernoulli_mle.png) |
-| 2 | ![poisson](assets/poisson_mle.png) |
+| 1 | ![bernoulli](assets/01_bernoulli_mle.png) |
+| 2 | ![poisson](assets/02_poisson_mle.png) |
 | 3 | ![mse=mle](assets/03_mse_equals_mle.png) |
 | 4 | ![cross-entropy](assets/04_cross_entropy.png) |
 | 5 | ![ridge=map](assets/05_ridge_map.png) |
