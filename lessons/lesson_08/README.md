@@ -6,19 +6,19 @@
 ![stack](https://img.shields.io/badge/stack-NumPy%20%7C%20Matplotlib-orange)
 ![format](https://img.shields.io/badge/format-8%20notebooks-lightgrey)
 
-> Распределение — это генеративный процесс. Его форму проверяют симуляцией (ЦПТ, Q-Q), параметры — оценкой (MoM/MLE), устойчивость — хвостами (Normal vs Cauchy). Байес замыкает цикл: prior × likelihood = posterior.
+> Распределение — это генеративный процесс. Его форму проверяют симуляцией (ЦПТ, Q-Q), параметры — оценкой (MoM/MLE), устойчивость — хвостами (Normal vs Cauchy). Байес замыкает цикл: prior · likelihood = posterior.
 
 ## Идея урока
 
 ```mermaid
 flowchart LR
-  D["PMF / PDF\n5 распределений"] --> SIM["симуляция:\nсумма Бернулли → Биномиальное"]
-  SIM --> CLT["ЦПТ:\nX̄ₙ → N(μ, σ²/n)"]
-  CLT --> DIAG["Q-Q plot:\nдиагностика формы"]
-  DIAG --> EST["оценка параметров:\nMoM ≡ MLE для нормали"]
-  EST --> MULTI["2D нормальное:\nΣ, Cholesky, эллипсы"]
-  MULTI --> TAILS["тяжёлые хвосты:\nNormal vs Cauchy"]
-  TAILS --> BAYES["байес:\nprior × likelihood = posterior"]
+  D["PMF и PDF: 5 распределений"] --> SIM["симуляция: сумма Бернулли даёт Биномиальное"]
+  SIM --> CLT["ЦПТ: среднее стремится к нормали, разброс убывает с ростом n"]
+  CLT --> DIAG["Q-Q plot: диагностика формы распределения"]
+  DIAG --> EST["оценка параметров: MoM совпадает с MLE для нормали"]
+  EST --> MULTI["2D нормальное: ковариация, Cholesky, эллипсы"]
+  MULTI --> TAILS["тяжёлые хвосты: Normal против Cauchy"]
+  TAILS --> BAYES["байес: prior · likelihood = posterior"]
 ```
 
 Читать урок в порядке: `theory/0N_….md` (вывод) → `solutions/0N_….ipynb` (код и проверки) → таблица ниже (что должно сойтись).
@@ -33,7 +33,7 @@ flowchart LR
 | [4](solutions/04_qq_plot.ipynb)|Sorted data vs Φ⁻¹(i/(n+1))|Q-Q: линейность ⇒ Normal; выпуклость ⇒ правый хвост|Normal→прямая y=x; Exp(1)→дуга concave-down|[04](theory/04_qq_plot.md)|
 | [5](solutions/05_parameter_estimation.ipynb)|X ~ N(μ,σ²), n=1000|MoM ≡ MLE для нормали: μ̂=X̄, σ̂²=(1/n)Σ(Xᵢ−X̄)²|σ̂_MLE < σ̂_unbiased (делёние на n vs n−1); оба ≈ 2.0|[05](theory/05_parameter_estimation.md)|
 | [6](solutions/06_2d_normal.ipynb)|X ~ N(0,Σ), Σ=[[1,0.9],[0.9,1]]|Cholesky X=LZ; эллипсы под 45°; оси √(1±ρ)|emp corr ≈ 0.90; контуры D=1σ,2σ,3σ совпадают с точными эллипсами|[06](theory/06_2d_normal.md)|
-| [7](solutions/07_heavy_tails.ipynb)|Normal(0,1) vs Cauchy(0,1), N=10⁶|P(|X|>5): экспоненциальный vs степенной хвост|freq_norm ≈ 0; freq_cauchy ≈ 0.127; Cauchy mean/std нестабильны|[07](theory/07_heavy_tails.md)|
+| [7](solutions/07_heavy_tails.ipynb)|Normal(0,1) vs Cauchy(0,1), N=10⁶|P(\|X\|>5): экспоненциальный vs степенной хвост|freq_norm ≈ 0; freq_cauchy ≈ 0.127; Cauchy mean/std нестабильны|[07](theory/07_heavy_tails.md)|
 | [8](solutions/08_beta_prior.ipynb)|Beta(α,β) prior + Binom(n,k)|Posterior = Beta(α+k, β+n−k); сопряжённость|Beta(2,2)+4/5 → Beta(6,3); mean=6/9≈0.667; пик < 0.8|[08](theory/08_beta_prior.md)|
 
 ## Воспроизводимость
