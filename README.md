@@ -23,11 +23,11 @@
 │       ├── README.md              # карточка урока
 │       ├── solutions/             # 01_name.ipynb … 08_name.ipynb
 │       ├── theory/                # 01_name.md … 08_name.md
-│       ├── assets/                # графики из ноутбуков
-│       └── requirements.txt       # зависимости этого урока
+│       └── assets/                # графики из ноутбуков    
 ├── .gitattributes                 # атрибуты Git: правила концов строк (eol)
 ├── .gitignore                     # что не коммитим: venv/, __pycache__/, .ipynb_checkpoints/ и пр.
-└── README.md                      # этот файл: описание проекта, структура, темы уроков
+├── README.md                      # этот файл: описание проекта, структура, темы уроков
+└── requirements.txt               # зависимости этого урока
 ```
 
 Зависимости — внутри каждого урока: `pip install -r lessons/lesson_XX/requirements.txt`

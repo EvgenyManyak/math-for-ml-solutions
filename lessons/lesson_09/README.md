@@ -119,8 +119,8 @@ flowchart LR
 ```text
 lesson_09/
 ├── README.md              # этот файл
-├── solutions/             # file.ipynb
-├── theory/                # file.md
-├── assets/                # графики из ноутбуков
+├── solutions/             # 01_bernoulli_mle.ipynb … 08_bayes_vs_mle.ipynb
+├── theory/                # 01_bernoulli_mle.md … 08_bayes_vs_mle.md
+└── assets/                # графики из ноутбуков
 └── requirements.txt       # numpy, scipy, scikit-learn, matplotlib
 ```
