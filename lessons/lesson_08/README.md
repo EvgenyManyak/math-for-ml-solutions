@@ -67,12 +67,12 @@ flowchart LR
 
 | Задание|График|
 | --- | --- |
-| 1|![distributions](assets/task1_distributions.png)|
-| 2|![bernoulli_binomial](assets/task2_bernoulli_binomial.png)|
-| 3|![clt_uniform](assets/task3_clt_uniform.png)|
-| 4|![qq_plots](assets/task4_qq_plots.png)|
-| 6|![2d_normal](assets/task6_2d_normal.png)|
-| 8|![beta_prior](assets/task8_beta_prior.png)|
+| 1|![distributions](assets/01_key_distributions.png)|
+| 2|![bernoulli_binomial](assets/02_bernoulli_to_binomial.png)|
+| 3|![clt_uniform](assets/03_clt_uniform.png)|
+| 4|![qq_plots](assets/04_qq_plot.png)|
+| 6|![2d_normal](assets/06_2d_normal.png)|
+| 8|![beta_prior](assets/08_beta_prior.png)|
 
 Задания 5 и 7: результат — консольный вывод числовых таблиц (savefig не использовался).
 
@@ -100,13 +100,10 @@ flowchart LR
 
 ## Источники (APA)
 
-Bishop, C. M. (2006). *Pattern recognition and machine learning*. Springer.
-
-Murphy, K. P. (2012). *Machine learning: A probabilistic perspective*. MIT Press.
-
-Gelman, A., Carlin, J. B., Stern, H. S., Dunson, D. B., Vehtari, A., & Rubin, D. B. (2013). *Bayesian data analysis* (3rd ed.). CRC Press.
-
-Hastie, T., Tibshirani, R., & Friedman, J. (2009). *The elements of statistical learning* (2nd ed.). Springer.
+- Bishop, C. M. (2006). *Pattern recognition and machine learning*. Springer.
+- Murphy, K. P. (2012). *Machine learning: A probabilistic perspective*. MIT Press.
+- Gelman, A., Carlin, J. B., Stern, H. S., Dunson, D. B., Vehtari, A., & Rubin, D. B. (2013). *Bayesian data analysis* (3rd ed.). CRC Press.
+- Hastie, T., Tibshirani, R., & Friedman, J. (2009). *The elements of statistical learning* (2nd ed.). Springer.
 
 Все выводы и код в ноутбуках — собственные; заимствованные формулировки снабжены ссылками.
 
