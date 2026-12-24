@@ -1,4 +1,3 @@
-```markdown
 # Урок 08 · Ключевые распределения и ЦПТ на симуляциях
 
 ![topic](https://img.shields.io/badge/topic-Distributions%20%2F%20CLT-blue)
