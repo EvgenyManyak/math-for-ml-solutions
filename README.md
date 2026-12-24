@@ -19,82 +19,33 @@
 ```text
 ├── data/                          # датасеты к урокам
 ├── lessons/                       # задания по урокам
-│   ├── lesson_01/                 # Векторы и операции
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_02/                 # Матрицы и линейные преобразования
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_03/                 # Собственные числа и SVD
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_04/                 # Производные и градиенты
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_05/                 # Цепное правило и backprop
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_06/                 # Матричное дифференцирование
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_07/                 # Вероятность с нуля
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_08/                 # Ключевые распределения
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_09/                 # MLE и MAP
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_10/                 # Оптимизация
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   ├── lesson_11/                 # Теория информации
-│   │   ├── README.md
-│   │   ├── solutions/
-│   │   ├── theory/
-│   │   ├── assets/
-│   │   └── requirements.txt
-│   └── lesson_12/                 # Математика трансформеров
-│       ├── README.md
-│       ├── solutions/
-│       ├── theory/
-│       ├── assets/
-│       └── requirements.txt
+│   └── lesson_XX/                 # структура одинакова у всех уроков (темы — в таблице ниже)
+│       ├── README.md              # карточка урока
+│       ├── solutions/             # 01_name.ipynb … 08_name.ipynb
+│       ├── theory/                # 01_name.md … 08_name.md
+│       ├── assets/                # графики из ноутбуков
+│       └── requirements.txt       # зависимости этого урока
 └── venv/                          # виртуальное окружение (локально, в .gitignore)
 ```
 
 Зависимости — внутри каждого урока: `pip install -r lessons/lesson_XX/requirements.txt`
+
+## 📚 Темы уроков
+
+| № | Тема | Папка |
+|---|------|-------|
+| 01 | Векторы и операции | [lesson_01](lessons/lesson_01/) |
+| 02 | Матрицы и линейные преобразования | [lesson_02](lessons/lesson_02/) |
+| 03 | Собственные числа и SVD | [lesson_03](lessons/lesson_03/) |
+| 04 | Производные и градиенты | [lesson_04](lessons/lesson_04/) |
+| 05 | Цепное правило и backprop | [lesson_05](lessons/lesson_05/) |
+| 06 | Матричное дифференцирование | [lesson_06](lessons/lesson_06/) |
+| 07 | Вероятность с нуля | [lesson_07](lessons/lesson_07/) |
+| 08 | Ключевые распределения | [lesson_08](lessons/lesson_08/) |
+| 09 | MLE и MAP | [lesson_09](lessons/lesson_09/) |
+| 10 | Оптимизация | [lesson_10](lessons/lesson_10/) |
+| 11 | Теория информации | [lesson_11](lessons/lesson_11/) |
+| 12 | Математика трансформеров | [lesson_12](lessons/lesson_12/) |
 
 ## 🛠️ Стек
 
