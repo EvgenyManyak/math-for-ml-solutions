@@ -352,7 +352,7 @@ $$
 $$
 
 $$
-\text{false\_positive\_rate} \in \mathbb{R}
+\text{false\\_positive\\_rate} \in \mathbb{R}
 $$
 
 $$
