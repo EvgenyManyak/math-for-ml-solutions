@@ -22,7 +22,7 @@
 **Ковариационная матрица $\Sigma$:** симметричная положительно полуопределённая матрица размера $d \times d$, описывающая разброс и взаимную зависимость компонент.
 
 $$
-\Sigma = \begin{pmatrix} \sigma_{11} & \sigma_{12} \cr \sigma_{21} & \sigma_{22} \end{pmatrix} = \begin{pmatrix} \text{Var}(X_1) & \text{Cov}(X_1, X_2) \cr \text{Cov}(X_2, X_1) & \text{Var}(X_2) \end{pmatrix}
+\Sigma = \begin{pmatrix} \sigma_{11} & \sigma_{12} \\\\ \sigma_{21} & \sigma_{22} \end{pmatrix} = \begin{pmatrix} \text{Var}(X_1) & \text{Cov}(X_1, X_2) \\\\ \text{Cov}(X_2, X_1) & \text{Var}(X_2) \end{pmatrix}
 $$
 
 где $\sigma_{12} = \sigma_{21}$.
@@ -42,7 +42,7 @@ $$
 Пусть у нас есть две случайные величины $X$ и $Y$. Их совместное распределение задаётся вектором средних $\boldsymbol{\mu} = [\mu_x, \mu_y]^T$ и матрицей:
 
 $$
-\Sigma = \begin{pmatrix} \sigma_x^2 & \rho \sigma_x \sigma_y \cr \rho \sigma_x \sigma_y & \sigma_y^2 \end{pmatrix}
+\Sigma = \begin{pmatrix} \sigma_x^2 & \rho \sigma_x \sigma_y \\\\ \rho \sigma_x \sigma_y & \sigma_y^2 \end{pmatrix}
 $$
 
 где:
@@ -76,7 +76,7 @@ $$
 Выборочное среднее (вектор):
 
 $$
-\bar{\mathbf{x}} = \frac{1}{N} \sum_{i=1}^{N} \mathbf{x}_i = \begin{bmatrix} \bar{x}_1 \cr \bar{x}_2 \end{bmatrix}
+\bar{\mathbf{x}} = \frac{1}{N} \sum_{i=1}^{N} \mathbf{x}_i = \begin{bmatrix} \bar{x}_1 \\\\ \bar{x}_2 \end{bmatrix}
 $$
 
 Центрирование данных: для каждой точки вычитаем среднее:
@@ -96,7 +96,7 @@ $$
 Распишем по элементам для 2D:
 
 $$
-S = \begin{pmatrix} s_{11} & s_{12} \cr s_{21} & s_{22} \end{pmatrix}
+S = \begin{pmatrix} s_{11} & s_{12} \\\\ s_{21} & s_{22} \end{pmatrix}
 $$
 
 где:
@@ -203,7 +203,7 @@ S_sample[1][0] <- S_sample[0][1]  // Симметрия
 
 **Задание невозможной матрицы.**
 
-Попытка задать $\Sigma = \begin{pmatrix} 1 & 2 \cr 2 & 1 \end{pmatrix}$. Здесь $\sigma_{xy} = 2$, а $\sigma_x \sigma_y = 1 \cdot 1 = 1$. Корреляция $\rho = 2/1 = 2 > 1$. Это невозможно. Детерминант $1\cdot1 - 2\cdot2 = -3 < 0$. Генератор упадёт с ошибкой. Правило: $|\sigma_{xy}| \le \sqrt{\sigma_{xx}\sigma_{yy}}$.
+Попытка задать $\Sigma = \begin{pmatrix} 1 & 2 \\\\ 2 & 1 \end{pmatrix}$. Здесь $\sigma_{xy} = 2$, а $\sigma_x \sigma_y = 1 \cdot 1 = 1$. Корреляция $\rho = 2/1 = 2 > 1$. Это невозможно. Детерминант $1\cdot1 - 2\cdot2 = -3 < 0$. Генератор упадёт с ошибкой. Правило: $|\sigma_{xy}| \le \sqrt{\sigma_{xx}\sigma_{yy}}$.
 
 **Путаница между ковариацией и корреляцией.**
 
@@ -241,13 +241,13 @@ S_sample[1][0] <- S_sample[0][1]  // Симметрия
 
 **Проверка 1: Диагональная матрица (независимость)**
 
-Задайте $\Sigma = \begin{pmatrix} 1 & 0 \cr 0 & 1 \end{pmatrix}$. Ожидание: облако точек должно быть круглым (если масштабы осей равны). Выборочная ковариация $s_{12}$ должна быть близка к 0 (порядка $1/\sqrt{N} \approx 0.03$). Если $s_{12}$ получилось 0.5 — ошибка в генерации или формуле.
+Задайте $\Sigma = \begin{pmatrix} 1 & 0 \\\\ 0 & 1 \end{pmatrix}$. Ожидание: облако точек должно быть круглым (если масштабы осей равны). Выборочная ковариация $s_{12}$ должна быть близка к 0 (порядка $1/\sqrt{N} \approx 0.03$). Если $s_{12}$ получилось 0.5 — ошибка в генерации или формуле.
 
 **Проверка 2: Сильная корреляция**
 
 Задайте $\sigma_x = 1, \sigma_y = 1, \rho = 0.9 \Rightarrow \sigma_{xy} = 0.9$.
 
-$\Sigma = \begin{pmatrix} 1 & 0.9 \cr 0.9 & 1 \end{pmatrix}$. Ожидание: облако точек вытянуто вдоль прямой $y=x$. Выборочная матрица должна быть близка к заданной. Проверьте детерминант выборочной матрицы: он должен быть положительным.
+$\Sigma = \begin{pmatrix} 1 & 0.9 \\\\ 0.9 & 1 \end{pmatrix}$. Ожидание: облако точек вытянуто вдоль прямой $y=x$. Выборочная матрица должна быть близка к заданной. Проверьте детерминант выборочной матрицы: он должен быть положительным.
 
 **Проверка 3: Ручной расчёт на 3 точках**
 
@@ -261,21 +261,21 @@ $\Sigma = \begin{pmatrix} 1 & 0.9 \cr 0.9 & 1 \end{pmatrix}$. Ожидание: 
 Вычислим $S = \frac{1}{3-1} \sum \mathbf{z}_i \mathbf{z}_i^T$.
 
 $$
-\mathbf{z}_1 \mathbf{z}_1^T = \begin{pmatrix} 1 \cr 2 \end{pmatrix} \begin{pmatrix} 1 & 2 \end{pmatrix} = \begin{pmatrix} 1 & 2 \cr 2 & 4 \end{pmatrix}
+\mathbf{z}_1 \mathbf{z}_1^T = \begin{pmatrix} 1 \\\\ 2 \end{pmatrix} \begin{pmatrix} 1 & 2 \end{pmatrix} = \begin{pmatrix} 1 & 2 \\\\ 2 & 4 \end{pmatrix}
 $$
 
 $$
-\mathbf{z}_2 \mathbf{z}_2^T = \begin{pmatrix} -1 \cr -2 \end{pmatrix} \begin{pmatrix} -1 & -2 \end{pmatrix} = \begin{pmatrix} 1 & 2 \cr 2 & 4 \end{pmatrix}
+\mathbf{z}_2 \mathbf{z}_2^T = \begin{pmatrix} -1 \\\\ -2 \end{pmatrix} \begin{pmatrix} -1 & -2 \end{pmatrix} = \begin{pmatrix} 1 & 2 \\\\ 2 & 4 \end{pmatrix}
 $$
 
 $$
-\mathbf{z}_3 \mathbf{z}_3^T = \begin{pmatrix} 0 \cr 0 \end{pmatrix} \begin{pmatrix} 0 & 0 \end{pmatrix} = \begin{pmatrix} 0 & 0 \cr 0 & 0 \end{pmatrix}
+\mathbf{z}_3 \mathbf{z}_3^T = \begin{pmatrix} 0 \\\\ 0 \end{pmatrix} \begin{pmatrix} 0 & 0 \end{pmatrix} = \begin{pmatrix} 0 & 0 \\\\ 0 & 0 \end{pmatrix}
 $$
 
-Сумма = $\begin{pmatrix} 2 & 4 \cr 4 & 8 \end{pmatrix}$. Делим на $N-1 = 2$:
+Сумма = $\begin{pmatrix} 2 & 4 \\\\ 4 & 8 \end{pmatrix}$. Делим на $N-1 = 2$:
 
 $$
-S = \begin{pmatrix} 1 & 2 \cr 2 & 4 \end{pmatrix}
+S = \begin{pmatrix} 1 & 2 \\\\ 2 & 4 \end{pmatrix}
 $$
 
 Проверьте свой код на этом микро-примере. Если он выдаёт другие числа — ошибка в формуле или индексации.
