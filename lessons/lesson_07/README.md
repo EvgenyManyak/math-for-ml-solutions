@@ -1,9 +1,9 @@
 # Урок 07 · Вероятность с нуля
 
-https://img.shields.io/badge/topic-Probability%20from%20scratch-blue
-https://img.shields.io/badge/homework-0%2F8-success
-https://img.shields.io/badge/stack-NumPy%20%7C%20SciPy%20%7C%20pandas%20%7C%20Matplotlib-orange
-https://img.shields.io/badge/format-8%20notebooks-lightgrey
+![topic](https://img.shields.io/badge/topic-Probability%20from%20scratch-blue)
+![status](https://img.shields.io/badge/homework-8%2F8-success)
+![stack](https://img.shields.io/badge/stack-NumPy%20%7C%20SciPy%20%7C%20pandas%20%7C%20Matplotlib-orange)
+![format](https://img.shields.io/badge/format-8%20notebooks-lightgrey)
 
 > Вероятность проверяема: каждая формула урока подтверждается инвариантом, граничным случаем или симуляцией, а не интуицией. От базовой ставки Байеса через ЗБЧ и моменты распределений — к условным вероятностям на реальных данных.
 
@@ -63,9 +63,9 @@ flowchart LR
 
 | Задание | График |
 | --- | --- |
-| 4 | ![lln](assets/lln_convergence.png) |
-| 5 | ![poisson](assets/poisson_histogram.png) |
-| 6 | ![cov](assets/cov_matrix.png) |
+| 4 | ![lln](assets/04_law_of_large_numbers.png) |
+| 5 | ![poisson](assets/05_poisson_e_var.png) |
+| 6 | ![cov](assets/06_covariance_matrix.png) |
 
 Задания 1, 2, 3, 7, 8: результат — консольный вывод числовых таблиц (savefig не использовался).
 
